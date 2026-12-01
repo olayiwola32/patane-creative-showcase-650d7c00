@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight, Award, Heart, Linkedin, Target, Users } from "lucide-react";
-import portrait from "@/assets/qudus-olayiwola-profile.png.asset.json";
 import Reveal from "@/components/Reveal";
 
 const values = [
@@ -31,13 +30,13 @@ const capabilities = [
 ];
 
 const About = () => (
-  <div>
+  <div className="overflow-x-clip">
     <section className="bg-primary py-14 text-primary-foreground md:py-20">
       <div className="container mx-auto grid items-center gap-10 px-4 md:grid-cols-[0.82fr_1.18fr] md:gap-14">
         <Reveal from="left" className="relative mx-auto w-full max-w-xl md:max-w-none">
           <div className="overflow-hidden rounded-sm border border-primary-foreground/15 bg-secondary shadow-[var(--shadow-large)]">
             <img
-              src={portrait.url}
+              src="/images/qudus-olayiwola-profile.webp"
               alt="Qudus Olayiwola, Founder and Lead E-commerce Specialist at QOA Creative Tech."
               className="aspect-[4/5] max-h-[680px] w-full object-cover object-[center_36%]"
               loading="eager"

@@ -63,6 +63,7 @@ const aboutPersonSchema = {
   jobTitle: "Founder and Lead E-commerce Specialist",
   description: "Founder and Lead E-commerce Specialist at QOA Creative Tech with over three years of experience in e-commerce store management, development, optimization, SEO, and growth.",
   url: `${siteUrl}/about`,
+  image: `${siteUrl}/images/qudus-olayiwola-profile.webp`,
   sameAs: ["https://ng.linkedin.com/in/qudus-odunewu"],
   worksFor: { "@id": organizationId },
   knowsAbout: [
