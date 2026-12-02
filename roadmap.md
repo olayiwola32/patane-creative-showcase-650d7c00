@@ -16,3 +16,6 @@
 - [x] Serve the real portrait as a same-origin public image and verify it loads at desktop, tablet, and mobile widths.
 - [x] Fix About-page horizontal overflow and duplicated route-specific search/social descriptions; verify metadata, schema, links, and build/runtime signals.
 - [ ] Check Search Console indexing status — blocked because no Google Search Console connection is linked; indexing status remains unknown.
+- [ ] Restore Olive&Coop portfolio images/video on the custom domain, add the four supplied project screenshots, emphasize verified sales and traffic results, and feature Olive&Coop first.
+- [ ] Add an animated five-specialist team section before “What guides us,” using verified bios, roles, website links, and portraits; wait for Ayoade, Abudex, and GBTech source details where unavailable.
+- [ ] Add the SPA fallback needed for direct page reloads on the Vercel-hosted custom domain and verify all main routes.
