@@ -1,7 +1,37 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, Award, Heart, Linkedin, Target, Users } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Award, Heart, Linkedin, Target, Users } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import elizabethPortrait from "@/assets/team/elizabeth-aes-portrait.jpg.asset.json";
+import ronDigitalLogo from "@/assets/team/ron-digital-logo.png.asset.json";
+
+const ASSET_ORIGIN = "https://qudusolayiwolaqct.lovable.app";
+const assetUrl = (path: string) => new URL(path, ASSET_ORIGIN).toString();
+
+const teamMembers = [
+  {
+    name: "Elizabeth",
+    role: "Digital Marketing & SEO Specialist",
+    organization: "AES Solutions",
+    website: "https://aessolutionsteam.sbs/",
+    image: assetUrl(elizabethPortrait.url),
+    imageAlt: "Elizabeth of AES Solutions, pictured on the team’s About page.",
+    imageStyle: "portrait",
+    story: "Elizabeth is part of the collaborative team presented by AES Solutions. Its work spans search visibility, email marketing, brand customization, social media, and conversion improvement.",
+    specialties: ["SEO", "Email marketing", "Brand strategy", "Social media", "Conversion optimization"],
+  },
+  {
+    name: "Ron",
+    role: "Digital Strategy & Experience Specialist",
+    organization: "Ron Digital",
+    website: "https://rondigitalteam.sbs/",
+    image: assetUrl(ronDigitalLogo.url),
+    imageAlt: "Ron Digital logo, used because the public About page has no portrait.",
+    imageStyle: "logo",
+    story: "Ron Digital builds practical solutions around business goals, combining design, search visibility, and thoughtful customer journeys to strengthen online presence and support growth.",
+    specialties: ["Digital strategy", "Web design", "Search visibility", "Email systems", "Customer journeys"],
+  },
+];
 
 const values = [
   { icon: Target, title: "Results-Focused", description: "Every strategy and decision is guided by measurable outcomes and your business growth." },
@@ -58,7 +88,7 @@ const About = () => (
             <p>My name is Qudus Olayiwola, Founder and Lead E-commerce Specialist at QOA Creative Tech. I am an e-commerce specialist with over three years of experience helping businesses build, manage, optimize, and grow their online stores.</p>
             <p>My work focuses on improving e-commerce experiences through strategic store development, website redesign, search engine optimization, conversion rate optimization, digital marketing, and customer retention.</p>
             <p>I work across multiple e-commerce platforms, including Shopify, Wix, WooCommerce, and other leading commerce solutions, helping businesses improve their online visibility, customer experience, and overall store performance.</p>
-            <p>At QOA Creative Tech, I lead a team of four additional specialists with expertise in brand strategy, website development, technical optimization, email marketing, and digital content.</p>
+            <p>At QOA Creative Tech, I lead a team of five additional specialists with expertise in brand strategy, website development, technical optimization, email marketing, and digital content.</p>
             <p>Together, we combine technical expertise, creativity, and practical growth strategies to help businesses build stronger online experiences and achieve sustainable growth.</p>
             <p>My goal is simple: to help businesses get more from their e-commerce platforms through better technology, visibility, strategy, and execution.</p>
           </div>
@@ -71,6 +101,52 @@ const About = () => (
             <span className="text-sm text-primary-foreground/75">3+ years of e-commerce experience</span>
           </div>
         </Reveal>
+      </div>
+    </section>
+
+    <section className="py-16 md:py-20">
+      <div className="container mx-auto px-4">
+        <Reveal className="mb-10 max-w-2xl">
+          <p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-accent">Our team</p>
+          <h2 className="text-3xl font-bold md:text-4xl">Specialists who bring the work to life.</h2>
+          <p className="mt-3 text-muted-foreground">A collaborative team bringing strategy, visibility, and practical digital growth together.</p>
+        </Reveal>
+        <div className="grid gap-6 lg:grid-cols-2">
+          {teamMembers.map((member, index) => (
+            <Reveal key={member.name} delay={index * 0.1}>
+              <article className="h-full overflow-hidden rounded-sm border border-border bg-card shadow-[var(--shadow-soft)] transition-shadow duration-300 hover:shadow-[var(--shadow-medium)] md:grid md:grid-cols-[0.82fr_1.18fr]">
+                <img
+                  src={member.image}
+                  alt={member.imageAlt}
+                  loading="lazy"
+                  decoding="async"
+                  className={member.imageStyle === "logo"
+                    ? "aspect-[4/3] w-full bg-background object-contain p-8 md:aspect-auto md:h-full md:min-h-[360px]"
+                    : "aspect-[4/3] w-full object-cover object-top md:aspect-auto md:h-full md:min-h-[360px]"}
+                />
+                <div className="flex flex-col p-5 sm:p-6">
+                  <p className="text-xs font-semibold uppercase tracking-[0.1em] text-accent">{member.organization}</p>
+                  <h3 className="mt-2 text-2xl font-bold">{member.name}</h3>
+                  <p className="mt-1 text-sm font-semibold text-muted-foreground">{member.role}</p>
+                  <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{member.story}</p>
+                  <div className="mt-5">
+                    <h4 className="mb-2 text-xs font-semibold uppercase tracking-[0.1em] text-foreground">Core areas</h4>
+                    <div className="flex flex-wrap gap-2">
+                      {member.specialties.map((specialty) => (
+                        <span key={specialty} className="border border-border px-2 py-1 text-xs text-muted-foreground">{specialty}</span>
+                      ))}
+                    </div>
+                  </div>
+                  <Button asChild size="sm" variant="outline" className="mt-6 w-fit">
+                    <a href={member.website} target="_blank" rel="noopener noreferrer">
+                      Visit {member.organization} <ArrowUpRight aria-hidden="true" />
+                    </a>
+                  </Button>
+                </div>
+              </article>
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
 

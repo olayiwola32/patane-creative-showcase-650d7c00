@@ -31,6 +31,13 @@ import oliveAfterHero from "@/assets/portfolio/olive-after-1.png.asset.json";
 import oliveAfterCollections from "@/assets/portfolio/olive-after-2.png.asset.json";
 import oliveAfterExperience from "@/assets/portfolio/olive-after-3.png.asset.json";
 import olivePromoVideo from "@/assets/videos/olive-promo-video.mp4.asset.json";
+import oliveProductSeo from "@/assets/portfolio/olive-product-seo-audit.png.asset.json";
+import oliveStructuredData from "@/assets/portfolio/olive-structured-data-validation.png.asset.json";
+import oliveSalesPerformance from "@/assets/portfolio/olive-sales-performance.png.asset.json";
+import oliveBingOrder from "@/assets/portfolio/olive-bing-attributed-order.png.asset.json";
+
+const ASSET_ORIGIN = "https://qudusolayiwolaqct.lovable.app";
+const assetUrl = (path: string) => new URL(path, ASSET_ORIGIN).toString();
 
 type CaseStudy = {
   id: number;
@@ -42,7 +49,7 @@ type CaseStudy = {
   highlight: string;
   tags: string[];
   icon: typeof Store;
-  images: { src: string; alt: string; label?: string }[];
+  images: { src: string; alt: string; label?: string; featured?: boolean }[];
   video?: { src: string; poster?: string; alt: string };
   challenge: string;
   solution: string;
@@ -191,21 +198,25 @@ const caseStudies: CaseStudy[] = [
     platform: "Shopify",
     client: "Olive&Coop Boutique",
     duration: "3 weeks",
-    highlight: "Complete revamp + promo video",
+    highlight: "$1,335 sales · 2,509 sessions",
     tags: ["stores"],
     icon: Store,
     images: [
-      { src: oliveBeforeHero.url, alt: "Olive&Coop Boutique children's clothing storefront before the revamp", label: "Before" },
-      { src: oliveAfterHero.url, alt: "Olive&Coop Boutique refreshed branded hero section", label: "After" },
-      { src: oliveBeforeCollections.url, alt: "Olive&Coop Boutique collection grid before the revamp", label: "Before" },
-      { src: oliveAfterCollections.url, alt: "Olive&Coop Boutique reorganized shop-by-collection experience", label: "After" },
-      { src: oliveBeforeDesign.url, alt: "Olive&Coop Boutique earlier store sections before the revamp", label: "Before" },
-      { src: oliveAfterExperience.url, alt: "Olive&Coop Boutique testimonials, journal and refreshed footer", label: "After" },
+      { src: assetUrl(oliveSalesPerformance.url), alt: "Olive&Coop Boutique Shopify dashboard showing 2,509 sessions, $1,335 total sales, 33 orders, and a 0.35% conversion rate over the last 30 days", label: "Shopify results · 30 days", featured: true },
+      { src: assetUrl(oliveAfterHero.url), alt: "Olive&Coop Boutique refreshed branded storefront hero", label: "Store redesign" },
+      { src: assetUrl(oliveAfterCollections.url), alt: "Olive&Coop Boutique reorganized shop-by-collection experience", label: "Collection layout" },
+      { src: assetUrl(oliveAfterExperience.url), alt: "Olive&Coop Boutique testimonials, journal, and refreshed footer", label: "Store experience" },
+      { src: assetUrl(oliveProductSeo.url), alt: "Olive&Coop Boutique product SEO dashboard showing optimized product scores", label: "Product SEO" },
+      { src: assetUrl(oliveStructuredData.url), alt: "Structured-data validator showing valid product and organization schema", label: "Structured data" },
+      { src: assetUrl(oliveBingOrder.url), alt: "Shopify order details showing a paid order attributed to a Bing search session", label: "Bing-attributed order", featured: true },
+      { src: assetUrl(oliveBeforeHero.url), alt: "Olive&Coop Boutique storefront before the revamp", label: "Before" },
+      { src: assetUrl(oliveBeforeCollections.url), alt: "Olive&Coop Boutique collection grid before the revamp", label: "Before" },
+      { src: assetUrl(oliveBeforeDesign.url), alt: "Olive&Coop Boutique store sections before the revamp", label: "Before" },
     ],
-    video: { src: olivePromoVideo.url, poster: oliveAfterHero.url, alt: "Product promotional video created for Olive&Coop Boutique" },
+    video: { src: assetUrl(olivePromoVideo.url), poster: assetUrl(oliveAfterHero.url), alt: "Product promotional video created for Olive&Coop Boutique" },
     challenge: "The children's clothing boutique's storefront looked dated and generic, and it needed a refreshed shopping experience plus engaging promotional content to show off its warm brand.",
     solution: "Revamped the storefront with a new branded hero, reorganized shop-by-collection navigation, and refreshed product, testimonial, journal, and footer sections — and created an AI-powered product promotional video to bring the brand to life for shoppers.",
-    results: [{ metric: "Store Revamp", value: "100%", description: "Full redesign" }, { metric: "Hero & Branding", value: "New", description: "Branded storefront" }, { metric: "Promo Video", value: "1", description: "Product video created" }, { metric: "Collections", value: "10+", description: "Reorganized" }],
+    results: [{ metric: "Sessions", value: "2,509", description: "+375% in 30 days" }, { metric: "Total Sales", value: "$1,335", description: "Last 30 days" }, { metric: "Orders", value: "33", description: "Last 30 days" }, { metric: "Conversion Rate", value: "0.35%", description: "Last 30 days" }],
     services: ["Website Revamp", "UI/UX Redesign", "AI Promotional Video", "Merchandising"],
     testimonial: "The new store feels like our brand finally came to life — and the promo video brings it to even more shoppers.",
     testimonialAuthor: "Olive&Coop Boutique Team",
@@ -225,9 +236,9 @@ const Portfolio = () => {
   const [activeFilter, setActiveFilter] = useState("all");
   const [activeStudy, setActiveStudy] = useState<CaseStudy | null>(null);
 
-  const visibleStudies = caseStudies.filter(
-    (study) => activeFilter === "all" || study.tags.includes(activeFilter)
-  );
+  const visibleStudies = caseStudies
+    .filter((study) => activeFilter === "all" || study.tags.includes(activeFilter))
+    .sort((left, right) => left.client === "Olive&Coop Boutique" ? -1 : right.client === "Olive&Coop Boutique" ? 1 : 0);
 
   const stats = [
     { value: `${caseStudies.length}`, label: "Featured case studies" },
@@ -295,7 +306,7 @@ const Portfolio = () => {
                     className="group block w-full overflow-hidden rounded-lg border border-border bg-card text-left shadow-[var(--shadow-soft)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[var(--shadow-large)]"
                   >
                     <div className="relative overflow-hidden bg-muted">
-                      <img src={study.images[0].src} alt={study.images[0].alt} loading="lazy" className="aspect-[4/3] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.06]" />
+                      <img src={study.images[0].src} alt={study.images[0].alt} loading="lazy" className={study.client === "Olive&Coop Boutique" ? "aspect-[4/3] w-full bg-background object-contain p-3" : "aspect-[4/3] w-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.06]"} />
                       <div className="absolute inset-0 bg-gradient-to-t from-primary/95 via-primary/40 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
                       <span className="absolute left-4 top-4 inline-flex items-center gap-2 rounded-full bg-background/90 px-3 py-1.5 text-xs font-semibold text-foreground backdrop-blur-sm"><study.icon className="h-3.5 w-3.5 text-accent" />{study.category}</span>
                       {study.video && (
@@ -346,8 +357,8 @@ const Portfolio = () => {
             <div className="space-y-7">
               <div className={`grid gap-3 ${activeStudy.images.length > 1 ? "sm:grid-cols-2" : ""}`}>
                 {activeStudy.images.map((image) => (
-                  <div key={image.src} className="relative overflow-hidden rounded-md border border-border bg-muted">
-                    <img src={image.src} alt={image.alt} loading="lazy" className="w-full object-contain" />
+                  <div key={image.src} className={`relative overflow-hidden rounded-md border border-border bg-muted ${image.featured ? "sm:col-span-2" : ""}`}>
+                    <img src={image.src} alt={image.alt} loading="lazy" className={image.featured ? "max-h-[70vh] w-full object-contain" : "w-full object-contain"} />
                     {image.label && (
                       <span className="absolute left-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-semibold text-foreground shadow-sm backdrop-blur-sm">{image.label}</span>
                     )}
