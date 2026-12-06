@@ -6,7 +6,6 @@
 - [x] Remove the team/"meet the specialists" sections from the homepage and About page.
 - [x] Add site-wide scroll animations, animated homepage hero with parallax and count-up stats, and a filterable case-study showcase with detail dialogs.
 - [x] Verify responsive page rendering, all portfolio images, important links/forms, preserved fixed prices and checkout routes, and the latest build logs.
-- [x] Resolved: team member profiles are no longer needed (team sections removed at user request).
 - [x] Fixed flickering count-up stats (restarted on every re-render) and set stable values: 5 growth areas, 30+ projects completed, 3+ years of experience.
 - [x] Added Olive&Coop Boutique website revamp case study with before/after screenshots and embedded product promotional video.
 - [x] Added showcase images for all services on the Services page (previously only Book Marketing and AI Videos had them).
@@ -17,5 +16,5 @@
 - [x] Fix About-page horizontal overflow and duplicated route-specific search/social descriptions; verify metadata, schema, links, and build/runtime signals.
 - [ ] Check Search Console indexing status — blocked because no Google Search Console connection is linked; indexing status remains unknown.
 - [x] Restore Olive&Coop portfolio images/video on the custom domain, add the four supplied project screenshots, emphasize verified sales and traffic results, and feature Olive&Coop first.
-- [ ] Complete the animated five-specialist team section before “What guides us”; Elizabeth and Ron are verified, while Abdullah’s and Gafar’s portraits/About pages and Ayoade’s website are still needed.
+- [ ] Complete the animated five-specialist team section before “What guides us”; Elizabeth, Ron, and Abdullah are verified, while Gafar’s profile and Ayoade’s website details remain pending.
 - [x] Add the SPA fallback needed for direct page reloads on the Vercel-hosted custom domain and verify all main routes.

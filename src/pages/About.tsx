@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight, Award, Heart, Linkedin, Target, Users } from 
 import Reveal from "@/components/Reveal";
 import elizabethPortrait from "@/assets/team/elizabeth-aes-portrait.jpg.asset.json";
 import ronDigitalLogo from "@/assets/team/ron-digital-logo.png.asset.json";
+import abdullahPortrait from "@/assets/team/abudex-abdullah-portrait.jpg.asset.json";
 
 const ASSET_ORIGIN = "https://qudusolayiwolaqct.lovable.app";
 const assetUrl = (path: string) => new URL(path, ASSET_ORIGIN).toString();
@@ -30,6 +31,17 @@ const teamMembers = [
     imageStyle: "logo",
     story: "Ron Digital builds practical solutions around business goals, combining design, search visibility, and thoughtful customer journeys to strengthen online presence and support growth.",
     specialties: ["Digital strategy", "Web design", "Search visibility", "Email systems", "Customer journeys"],
+  },
+  {
+    name: "Abdullah",
+    role: "Founder & Shopify Growth Specialist",
+    organization: "Abudex Digital",
+    website: "https://abudexdigital.sbs/",
+    image: assetUrl(abdullahPortrait.url),
+    imageAlt: "Abdullah, founder of Abudex Digital, in a light traditional outfit.",
+    imageStyle: "portrait-tall",
+    story: "Abdullah founded Abudex Digital to help businesses build Shopify stores that perform. He reports more than five years of hands-on Shopify experience and over 50 delivered projects, with work spanning store speed, user experience, conversion-focused design, Shopify development, custom integrations, and e-commerce strategy.",
+    specialties: ["Shopify development", "Conversion optimization", "Custom integrations", "E-commerce strategy", "Store speed & UX"],
   },
 ];
 
@@ -122,7 +134,9 @@ const About = () => (
                   decoding="async"
                   className={member.imageStyle === "logo"
                     ? "aspect-[4/3] w-full bg-background object-contain p-8 md:aspect-auto md:h-full md:min-h-[360px]"
-                    : "aspect-[4/3] w-full object-cover object-top md:aspect-auto md:h-full md:min-h-[360px]"}
+                    : member.imageStyle === "portrait-tall"
+                      ? "aspect-[4/5] w-full object-cover object-top md:aspect-auto md:h-full md:min-h-[360px]"
+                      : "aspect-[4/3] w-full object-cover object-top md:aspect-auto md:h-full md:min-h-[360px]"}
                 />
                 <div className="flex flex-col p-5 sm:p-6">
                   <p className="text-xs font-semibold uppercase tracking-[0.1em] text-accent">{member.organization}</p>
