@@ -16,5 +16,5 @@
 - [x] Fix About-page horizontal overflow and duplicated route-specific search/social descriptions; verify metadata, schema, links, and build/runtime signals.
 - [ ] Check Search Console indexing status — blocked because no Google Search Console connection is linked; indexing status remains unknown.
 - [x] Restore Olive&Coop portfolio images/video on the custom domain, add the four supplied project screenshots, emphasize verified sales and traffic results, and feature Olive&Coop first.
-- [ ] Complete the animated five-specialist team section before “What guides us”; Elizabeth, Ron, and Abdullah are verified, while Gafar’s profile and Ayoade’s website details remain pending.
+- [ ] Complete the animated five-specialist team section before “What guides us”; Elizabeth, Ron, Abdullah, and Gafar are verified, while Ayoade’s website details remain pending.
 - [x] Add the SPA fallback needed for direct page reloads on the Vercel-hosted custom domain and verify all main routes.

@@ -5,6 +5,7 @@ import Reveal from "@/components/Reveal";
 import elizabethPortrait from "@/assets/team/elizabeth-aes-portrait.jpg.asset.json";
 import ronDigitalLogo from "@/assets/team/ron-digital-logo.png.asset.json";
 import abdullahPortrait from "@/assets/team/abudex-abdullah-portrait.jpg.asset.json";
+import gafarPortrait from "@/assets/team/gbtech-gafar-portrait.jpg.asset.json";
 
 const ASSET_ORIGIN = "https://qudusolayiwolaqct.lovable.app";
 const assetUrl = (path: string) => new URL(path, ASSET_ORIGIN).toString();
@@ -42,6 +43,17 @@ const teamMembers = [
     imageStyle: "portrait-tall",
     story: "Abdullah founded Abudex Digital to help businesses build Shopify stores that perform. He reports more than five years of hands-on Shopify experience and over 50 delivered projects, with work spanning store speed, user experience, conversion-focused design, Shopify development, custom integrations, and e-commerce strategy.",
     specialties: ["Shopify development", "Conversion optimization", "Custom integrations", "E-commerce strategy", "Store speed & UX"],
+  },
+  {
+    name: "Gafar",
+    role: "Founder & Performance Marketing Specialist",
+    organization: "GBTech Solutions",
+    website: "https://gbtechsolutions.sbs/",
+    image: assetUrl(gafarPortrait.url),
+    imageAlt: "Gafar, founder of GBTech Solutions, in a dark suit and tie outdoors.",
+    imageStyle: "portrait-tall",
+    story: "Gafar founded GBTech Solutions to help businesses of every size grow online. His supplied profile describes years of experience across e-commerce, digital marketing, and web development, with expertise spanning email marketing, search engine optimization, social media optimization, paid campaigns, Shopify development, and branding.",
+    specialties: ["Paid search & social ads", "Email marketing", "Social media optimization", "Branding", "SEO"],
   },
 ];
 
