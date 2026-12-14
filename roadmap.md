@@ -18,3 +18,4 @@
 - [x] Restore Olive&Coop portfolio images/video on the custom domain, add the four supplied project screenshots, emphasize verified sales and traffic results, and feature Olive&Coop first.
 - [ ] Complete the animated five-specialist team section before “What guides us”; Elizabeth, Ron, Abdullah, and Gafar are verified, while Ayoade’s website details remain pending.
 - [x] Add the SPA fallback needed for direct page reloads on the Vercel-hosted custom domain and verify all main routes.
+- [ ] Implement the uploaded AEO/GEO brief: audit and optimize content, dedicated service/resource pages, structured data, internal links, crawler rules, sitemap, llms files, and verify existing functionality.
