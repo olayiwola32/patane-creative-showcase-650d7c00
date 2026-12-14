@@ -77,7 +77,7 @@ const Checkout = () => {
       } else {
         throw new Error("Failed to get payment URL");
       }
-    } catch (err: any) {
+    } catch (err) {
       console.error("Payment error:", err);
       toast({
         title: "Payment Error",
@@ -121,6 +121,8 @@ const Checkout = () => {
             <ArrowLeft className="mr-2 h-4 w-4" /> Back to Pricing
           </Link>
         </Button>
+
+        <h1 className="mb-6 text-3xl font-bold">Secure service checkout</h1>
 
         {/* Order Summary */}
         <Card className="mb-8 border-accent/30">

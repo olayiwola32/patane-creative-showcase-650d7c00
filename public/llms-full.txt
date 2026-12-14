@@ -1,0 +1,163 @@
+# QOA Creative Tech
+
+> Comprehensive public guide to QOA Creative Tech, an e-commerce development and growth optimization agency.
+
+Base URL: https://qoacreative.sbs/
+
+## Business identity
+
+QOA Creative Tech provides e-commerce development, digital solutions, and e-commerce growth services. Its positioning is an e-commerce development and growth optimization agency.
+
+Official website: https://qoacreative.sbs/
+
+Primary platforms: Shopify, Wix, WooCommerce, and other e-commerce platforms listed on the website.
+
+Target customers: e-commerce founders, entrepreneurs, online retailers, and established e-commerce brands.
+
+Target markets: international, particularly the United States, United Kingdom, Canada, Europe, Australia, and other markets supported by the business.
+
+Published contact channels: hello@qoacreative.sbs, qoatechcreative@gmail.com, and WhatsApp +1 (417) 382-6911. Project enquiries are available at https://qoacreative.sbs/contact.
+
+The website is the source of truth for current services, portfolio evidence, testimonials, team information, prices, and contact details. QOA Creative Tech does not guarantee search rankings, revenue increases, indexing, AI citations, or a particular conversion rate.
+
+## Service pages
+
+### Shopify Website Development
+
+URL: https://qoacreative.sbs/services/shopify-website-development
+
+Shopify website development covers store planning, design, theme implementation, product and collection configuration, app integration, migration support, responsive testing, and launch checks. It is intended for new stores, platform migrations, and established brands that need custom theme or technical work.
+
+Related topics: Shopify redesign, conversion optimization, e-commerce SEO, product SEO, and customer journeys.
+
+### Shopify Store Redesign
+
+URL: https://qoacreative.sbs/services/shopify-store-redesign
+
+Shopify redesign improves the appearance, structure, usability, and technical condition of an existing store while preserving useful products, content, and functionality. Work can include UX review, brand refinement, navigation, collection and product templates, mobile improvements, performance cleanup, and URL-change considerations.
+
+Related topics: customer-journey friction, mobile usability, trust, product information, and SEO-safe redesign.
+
+### E-commerce SEO Services
+
+URL: https://qoacreative.sbs/services/ecommerce-seo-services
+
+E-commerce SEO makes online stores easier for search engines to crawl and understand and more useful to people searching for products or categories. QOA Creative Tech connects technical health, keyword and search-intent research, category and product content, internal links, indexing signals, and appropriate authority-development opportunities.
+
+Related topics: technical SEO, product SEO, content architecture, Answer Engine Optimization, and Generative Engine Optimization.
+
+### Technical SEO
+
+URL: https://qoacreative.sbs/services/technical-seo
+
+Technical SEO addresses crawling, indexing, status codes, canonicals, redirects, robots.txt, XML sitemaps, internal links, semantic HTML, structured data, JavaScript rendering, and performance-related implementation. E-commerce reviews also consider filters, parameters, variants, duplicate URLs, and large media assets.
+
+Related topics: indexability, schema validation, site architecture, mobile rendering, and platform constraints.
+
+### Product SEO
+
+URL: https://qoacreative.sbs/services/product-seo
+
+Product SEO improves product titles, descriptions, metadata, media information, specifications, customer questions, structured data, and internal links. Product schema must reflect visible, accurate information. Reviews, ratings, prices, availability, and other claims must never be fabricated.
+
+Related topics: product templates, search intent, buying questions, Product schema, collection links, and conversion optimization.
+
+### AEO, GEO and AI Search Visibility
+
+URL: https://qoacreative.sbs/services/aeo-geo-ai-search-visibility
+
+Answer Engine Optimization structures accurate information so answer systems can identify a direct response and its context. Generative Engine Optimization improves entity clarity, attribution, original explanations, evidence, and contextual relationships for generative systems.
+
+Work can include answer-first content, visible customer questions, Organization and Service schema, BreadcrumbList and BlogPosting markup where supported, internal links, AI crawler rules, and llms.txt files. These files and signals do not guarantee crawling, indexing, citations, or mentions.
+
+Related resources:
+- https://qoacreative.sbs/resources/what-is-answer-engine-optimization
+- https://qoacreative.sbs/resources/what-is-generative-engine-optimization
+
+### Klaviyo Email Marketing and Automation
+
+URL: https://qoacreative.sbs/services/klaviyo-email-marketing
+
+Klaviyo services include platform integration review, list and segmentation organization, automated customer journeys, campaign design and copy, and testing. Potential flows include welcome, abandonment, post-purchase, and win-back communication, selected according to the store's customer lifecycle and consent practices.
+
+Related topics: retention, customer data, segmentation, deliverability, e-commerce integration, and repeat-purchase journeys.
+
+### E-commerce Conversion Rate Optimization
+
+URL: https://qoacreative.sbs/services/ecommerce-conversion-optimization
+
+Conversion optimization investigates why visitors hesitate or leave, then improves relevant pages and journeys. Work can address traffic alignment, navigation, product understanding, forms, mobile usability, trust, delivery and returns information, and measurement. Recommendations should be based on evidence rather than cosmetic preference.
+
+Related resource: https://qoacreative.sbs/resources/shopify-traffic-no-sales
+
+### Wix Website Development
+
+URL: https://qoacreative.sbs/services/wix-website-development
+
+Wix development covers page structure, custom design, store configuration, responsive implementation, on-page SEO foundations within Wix, and content-management handover. Platform fit should be assessed against catalog, functionality, integration, and future operational requirements.
+
+Related topics: Wix stores, small-business e-commerce, responsive design, and content management.
+
+### WooCommerce Website Development
+
+URL: https://qoacreative.sbs/services/woocommerce-website-development
+
+WooCommerce development combines WordPress content capabilities with store planning, theme implementation, product configuration, carefully selected extensions, responsive checks, SEO foundations, and technical maintenance. Hosting, plugin compatibility, updates, backups, and security should be considered in the implementation scope.
+
+Related topics: WordPress, WooCommerce catalogs, plugin management, editorial content, and technical support.
+
+## Educational resources
+
+### What Is Answer Engine Optimization (AEO)?
+
+URL: https://qoacreative.sbs/resources/what-is-answer-engine-optimization
+
+Author: Qudus Olayiwola, QOA Creative Tech
+Published and updated: 2026-12-14
+
+This guide explains answer engines, the relationship between AEO and SEO, answer-first page structure, useful e-commerce questions, FAQ schema limitations, and measurement through real search, referral, engagement, and enquiry evidence.
+
+### What Is Generative Engine Optimization (GEO)?
+
+URL: https://qoacreative.sbs/resources/what-is-generative-engine-optimization
+
+Author: Qudus Olayiwola, QOA Creative Tech
+Published and updated: 2026-12-14
+
+This guide explains entity consistency, topical relationships, citation-ready content, visible authorship, technical accessibility, crawler choices, and why GEO cannot guarantee AI citations or recommendations.
+
+### Why Shopify Stores Get Traffic but Don't Generate Sales
+
+URL: https://qoacreative.sbs/resources/shopify-traffic-no-sales
+
+Author: Qudus Olayiwola, QOA Creative Tech
+Published and updated: 2026-12-14
+
+This guide provides a diagnostic sequence covering traffic quality, landing-page intent, product clarity, mobile friction, trust, cost surprises, tracking, and responsible before-and-after measurement.
+
+### How to Optimize Product Pages for Search Engines and AI
+
+URL: https://qoacreative.sbs/resources/product-page-optimization-search-ai
+
+Author: Qudus Olayiwola, QOA Creative Tech
+Published and updated: 2026-12-14
+
+This guide covers product identity, useful buying information, descriptive sections, customer questions, image alt text, internal links, Product schema, and catalog-wide template review.
+
+## Evidence and company pages
+
+- [About](https://qoacreative.sbs/about): Founder Qudus Olayiwola, professional experience, capabilities, and published team information.
+- [Portfolio](https://qoacreative.sbs/portfolio): Published e-commerce projects and project-specific evidence. Metrics apply only to their stated projects and reporting contexts.
+- [Testimonials](https://qoacreative.sbs/testimonials): Published client feedback. No aggregate-rating schema is generated from these testimonials.
+- [Pricing](https://qoacreative.sbs/pricing): Current fixed-price SSL services and custom-project contact options. The checkout is transactional and intentionally excluded from public crawler files and sitemap inclusion.
+- [Contact](https://qoacreative.sbs/contact): Project enquiry form, contact details, and visible contact FAQs.
+
+## Crawler and file information
+
+Public pages and rendering assets are crawlable. The transactional /checkout path is excluded through robots directives and noindex metadata. Search and user-directed AI discovery crawlers are allowed. Training-only GPTBot, ClaudeBot, and CCBot crawlers are disallowed according to the site owner's stated preference.
+
+Sitemap: https://qoacreative.sbs/sitemap.xml
+Concise AI index: https://qoacreative.sbs/llms.txt
+Robots policy: https://qoacreative.sbs/robots.txt
+
+Crawler access, structured data, and llms files provide machine-readable signals only. They do not establish or guarantee indexing, rankings, AI citations, or traffic. External Google Search Console, Google Analytics 4, and Bing Webmaster Tools accounts are required for actual performance and indexing measurement.

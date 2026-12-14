@@ -94,7 +94,6 @@ const About = () => (
               alt="Qudus Olayiwola, Founder and Lead E-commerce Specialist at QOA Creative Tech."
               className="aspect-[4/5] max-h-[680px] w-full object-cover object-[center_36%]"
               loading="eager"
-              fetchPriority="high"
               decoding="async"
             />
           </div>

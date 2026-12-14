@@ -21,9 +21,9 @@ const Home = () => {
   const contentY = useTransform(scrollYProgress, [0, 1], ["0%", "35%"]);
 
   const services = [
-    { number: "01", icon: ShoppingBag, title: "E-commerce development", description: "Thoughtful storefronts, migrations, redesigns, and technical improvements across leading commerce platforms.", href: "/services" },
-    { number: "02", icon: Search, title: "Search & visibility", description: "Technical and on-page SEO that makes your products easier to discover and your site easier to use.", href: "/services" },
-    { number: "03", icon: Mail, title: "Email & retention", description: "Klaviyo campaigns and automated customer journeys designed to encourage meaningful repeat visits.", href: "/services" },
+    { number: "01", icon: ShoppingBag, title: "E-commerce development", description: "Thoughtful storefronts, migrations, redesigns, and technical improvements across leading commerce platforms.", href: "/services/shopify-website-development" },
+    { number: "02", icon: Search, title: "Search & visibility", description: "Technical and on-page SEO that makes your products easier to discover and your site easier to use.", href: "/services/ecommerce-seo-services" },
+    { number: "03", icon: Mail, title: "Email & retention", description: "Klaviyo campaigns and automated customer journeys designed to encourage meaningful repeat visits.", href: "/services/klaviyo-email-marketing" },
     { number: "04", icon: TrendingUp, title: "Paid growth", description: "Focused Google and social advertising, supported by clear tracking and practical optimization.", href: "/services" },
     { number: "05", icon: Clapperboard, title: "Video & book marketing", description: "AI-powered product and promotional videos, plus marketing that puts books in front of real readers.", href: "/services" },
     { number: "06", icon: Code2, title: "Technology & support", description: "Hands-on troubleshooting, integrations, security fixes, and continuing technical care.", href: "/services" },
@@ -147,7 +147,7 @@ const Home = () => {
           <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-24 bg-gradient-to-l from-background to-transparent" />
           <div className="flex w-max animate-marquee items-center gap-14">
             {[...platforms, ...platforms].map((platform, index) => (
-              <span key={`${platform}-${index}`} className="flex items-center gap-14 whitespace-nowrap text-sm font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+              <span key={`${platform}-${index}`} aria-hidden={index >= platforms.length ? true : undefined} className="flex items-center gap-14 whitespace-nowrap text-sm font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                 {platform}
                 <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
               </span>
@@ -207,13 +207,15 @@ const Home = () => {
             <Reveal from="right"><p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-accent">Why QOA Creative Tech</p>
             <h2 className="mb-5 max-w-xl text-3xl font-bold leading-tight md:text-4xl">Strategy, creativity, and implementation—under one roof.</h2>
             <p className="mb-7 leading-relaxed text-muted-foreground">A strong online business depends on more than a good-looking store. We bring the technical, creative, and commercial pieces together, with clear communication at every stage.</p></Reveal>
-            <div className="grid gap-4 sm:grid-cols-2">
+            <ul className="grid gap-4 sm:grid-cols-2">
               {["Specialist e-commerce expertise", "Platform-flexible solutions", "Creative and technical capabilities", "Transparent project updates", "Practical, measurable improvements", "Long-term optimization support"].map((point, index) => (
-                <Reveal key={point} delay={0.08 * index}>
-                  <li className="flex list-none gap-3 border-t border-border pt-3 text-sm font-medium"><Check className="h-4 w-4 shrink-0 text-accent" />{point}</li>
-                </Reveal>
+                <li key={point}>
+                  <Reveal delay={0.08 * index}>
+                    <div className="flex gap-3 border-t border-border pt-3 text-sm font-medium"><Check className="h-4 w-4 shrink-0 text-accent" />{point}</div>
+                  </Reveal>
+                </li>
               ))}
-            </div>
+            </ul>
             <Reveal delay={0.2}><Button asChild variant="link" className="mt-6 px-0"><Link to="/about">Learn about our approach <ArrowRight /></Link></Button></Reveal>
           </div>
         </div>

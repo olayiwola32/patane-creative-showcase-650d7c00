@@ -11,6 +11,7 @@ const links = [
   { name: "Portfolio", path: "/portfolio" },
   { name: "Pricing", path: "/pricing" },
   { name: "Testimonials", path: "/testimonials" },
+  { name: "Resources", path: "/resources" },
   { name: "Contact", path: "/contact" },
 ];
 

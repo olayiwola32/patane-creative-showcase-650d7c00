@@ -15,7 +15,7 @@
 
     
     
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content="website" data-rh="true" />
     <meta property="og:url" content="https://qoacreative.sbs/" data-rh="true" />
     <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/cQQ7njoBHucOlCcPnk5Xx2VGBz42/social-images/social-1772246803758-qoa_logo_rmb.webp">
 
@@ -30,11 +30,55 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://qoacreative.sbs/#organization",
-        "name": "QOA Creative Tech",
-        "url": "https://qoacreative.sbs/",
-        "founder": { "@id": "https://qoacreative.sbs/about#person" }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://qoacreative.sbs/#organization",
+            "name": "QOA Creative Tech",
+            "url": "https://qoacreative.sbs/",
+            "description": "QOA Creative Tech is an e-commerce development and growth optimization agency serving founders, entrepreneurs, online retailers, and established e-commerce brands.",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://qoacreative.sbs/android-chrome-512x512.png",
+              "width": 512,
+              "height": 512
+            },
+            "founder": { "@id": "https://qoacreative.sbs/about#person" },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "sales",
+              "email": "hello@qoacreative.sbs",
+              "telephone": "+1-417-382-6911",
+              "availableLanguage": "English"
+            },
+            "sameAs": ["https://www.instagram.com/qoacreative_tech"],
+            "knowsAbout": [
+              "E-commerce website development",
+              "Shopify store design and development",
+              "Wix and WooCommerce website development",
+              "E-commerce website redesign and optimization",
+              "Technical SEO",
+              "Product SEO",
+              "Answer Engine Optimization",
+              "Generative Engine Optimization",
+              "AI search visibility optimization",
+              "Klaviyo email marketing and automation",
+              "Google Merchant Center optimization",
+              "Google Search Console and indexing optimization",
+              "Meta advertising and traffic optimization",
+              "E-commerce product video creation and animation",
+              "E-commerce conversion rate optimization"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://qoacreative.sbs/#website",
+            "url": "https://qoacreative.sbs/",
+            "name": "QOA Creative Tech",
+            "publisher": { "@id": "https://qoacreative.sbs/#organization" },
+            "inLanguage": "en"
+          }
+        ]
       }
     </script>
 </head>

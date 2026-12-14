@@ -1,0 +1,40 @@
+# QOA Creative Tech
+
+> QOA Creative Tech is an e-commerce development and growth optimization agency helping founders, online retailers, and established brands build, improve, and market online stores.
+
+Base URL: https://qoacreative.sbs/
+
+QOA Creative Tech supports Shopify, Wix, WooCommerce, and other e-commerce platforms. Its published services include store development and redesign, technical and product SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI search visibility, Klaviyo email marketing, conversion optimization, paid advertising, product videos, book marketing, and technical support.
+
+The business serves international clients, particularly in the United States, United Kingdom, Canada, Europe, and Australia. The website's portfolio, testimonials, and team pages are the source for published project and professional information. No ranking, revenue, indexing, or AI-citation outcome is guaranteed.
+
+## Services
+
+- [Services overview](https://qoacreative.sbs/services): Complete directory of QOA Creative Tech capabilities.
+- [Shopify Website Development](https://qoacreative.sbs/services/shopify-website-development): Store planning, theme implementation, configuration, migration, integrations, and responsive testing.
+- [Shopify Store Redesign](https://qoacreative.sbs/services/shopify-store-redesign): Brand, navigation, mobile usability, performance, and customer-journey improvements for existing stores.
+- [E-commerce SEO Services](https://qoacreative.sbs/services/ecommerce-seo-services): Technical health, keyword strategy, category and product optimization, internal links, and authority development.
+- [Technical SEO](https://qoacreative.sbs/services/technical-seo): Crawling, indexing, canonicals, structured data, architecture, rendering, and performance.
+- [Product SEO](https://qoacreative.sbs/services/product-seo): Product content, metadata, media, structured data, internal links, and customer questions.
+- [AEO, GEO and AI Search Visibility](https://qoacreative.sbs/services/aeo-geo-ai-search-visibility): Brand entities, direct answers, evidence, contextual links, and AI-search crawlability.
+- [Klaviyo Email Marketing](https://qoacreative.sbs/services/klaviyo-email-marketing): Setup, segmentation, automated flows, campaigns, and e-commerce integrations.
+- [E-commerce Conversion Optimization](https://qoacreative.sbs/services/ecommerce-conversion-optimization): Navigation, product pages, mobile usability, trust, forms, and customer-journey friction.
+- [Wix Website Development](https://qoacreative.sbs/services/wix-website-development): Custom Wix design, store configuration, SEO foundations, and content-management guidance.
+- [WooCommerce Website Development](https://qoacreative.sbs/services/woocommerce-website-development): WordPress and WooCommerce store design, configuration, integrations, SEO foundations, and technical care.
+
+## Resources
+
+- [Resource library](https://qoacreative.sbs/resources): Practical e-commerce discovery and growth guides.
+- [What Is Answer Engine Optimization?](https://qoacreative.sbs/resources/what-is-answer-engine-optimization): AEO definitions, page structure, direct answers, and measurement.
+- [What Is Generative Engine Optimization?](https://qoacreative.sbs/resources/what-is-generative-engine-optimization): Entity clarity, attribution, evidence, topical relationships, and limitations.
+- [Why Shopify Stores Get Traffic but Don't Generate Sales](https://qoacreative.sbs/resources/shopify-traffic-no-sales): Diagnosing traffic quality, product clarity, mobile UX, trust, and tracking.
+- [How to Optimize Product Pages for Search Engines and AI](https://qoacreative.sbs/resources/product-page-optimization-search-ai): Product information, structure, FAQs, links, and accurate schema.
+- [Comprehensive business and content guide](https://qoacreative.sbs/llms-full.txt): Expanded machine-readable overview of QOA Creative Tech and its public content.
+
+## Business Information
+
+- [About Qudus Olayiwola and QOA Creative Tech](https://qoacreative.sbs/about): Founder biography, professional capabilities, and team information.
+- [Portfolio and case studies](https://qoacreative.sbs/portfolio): Published e-commerce projects, project evidence, and documented results.
+- [Client testimonials](https://qoacreative.sbs/testimonials): Published client feedback.
+- [Service pricing](https://qoacreative.sbs/pricing): Published fixed-price SSL services and custom-project contact options.
+- [Contact QOA Creative Tech](https://qoacreative.sbs/contact): Project enquiry form and published contact channels.
