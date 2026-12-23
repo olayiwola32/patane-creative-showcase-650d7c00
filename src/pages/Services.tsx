@@ -1,7 +1,8 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight, BarChart3, BookOpen, Clapperboard, Globe, Mail, Palette, Search, ShoppingCart, TrendingUp, Wrench } from "lucide-react";
+import { ArrowRight, BriefcaseBusiness, BarChart3, BookOpen, Clapperboard, Globe, Mail, Palette, Search, ShoppingCart, TrendingUp, Wrench } from "lucide-react";
 import Reveal from "@/components/Reveal";
+import { careerCategory, careerDescription, careerServiceImage } from "@/data/careerServices";
 import bookMarketingImage from "@/assets/book-marketing.jpg";
 import aiProductVideoImage from "@/assets/ai-product-video.jpg";
 import serviceShopifyImage from "@/assets/service-shopify.jpg";
@@ -29,6 +30,7 @@ const services = [
   { icon: Clapperboard, title: "Product & Promotional AI Videos", description: "Scroll-stopping product and promotional videos created with AI—perfect for ads, social media, and product pages.", image: aiProductVideoImage, imageAlt: "A studio camera filming a product on a golden podium for a promotional video", features: ["AI-generated product videos", "Promotional & ad creatives", "Social-ready video formats", "Product showcases & demos"] },
   { icon: BookOpen, title: "Book Marketing", description: "Marketing that puts your book in front of real readers—launch campaigns, audience building, and author promotion.", image: bookMarketingImage, imageAlt: "An open book beside a phone and laptop showing marketing campaign results", features: ["Book launch campaigns", "Reader audience building", "Social & email promotion", "Author brand support"] },
   { icon: Wrench, title: "Backend & Technical Fixes", description: "Hands-on support to resolve issues, improve performance, and help your store run smoothly.", image: serviceTechnicalImage, imageAlt: "A developer's screen showing website code and a security fix in a terminal", features: ["Bug fixes & troubleshooting", "Speed optimization", "Security enhancements", "Third-party integrations"] },
+  { icon: BriefcaseBusiness, title: careerCategory, href: "/career-services", description: careerDescription, image: careerServiceImage, imageAlt: "A professional reviewing her career documents and portfolio in a modern office", features: ["Professional Resume & CV Services", "Cover Letter Writing", "LinkedIn Profile Optimization", "Personal Portfolio Websites", "Job Search & Application Assistance", "Career Branding & Positioning"] },
 ];
 
 const platforms = ["Shopify", "WooCommerce", "Wix", "BigCommerce", "Squarespace Commerce", "Adobe Commerce"];

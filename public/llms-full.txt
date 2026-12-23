@@ -22,6 +22,12 @@ The website is the source of truth for current services, portfolio evidence, tes
 
 ## Service pages
 
+### Career Development & Professional Branding
+
+URL: https://qoacreative.sbs/career-services
+
+Career services include professional resume and CV writing, ATS-conscious formatting and compatibility assessments, cover letter writing, LinkedIn profile creation and optimization, personal portfolio website development, job search and application assistance, and professional personal branding. Services are tailored to students, graduates, experienced professionals, executives, consultants, career changers, and international or remote job seekers. The process covers discovery, assessment, strategy, development, and delivery with agreed support. No interviews, job offers, placements or passage through every employer’s ATS screening system are guaranteed. Career inquiries use https://qoacreative.sbs/contact.
+
 ### Shopify Website Development
 
 URL: https://qoacreative.sbs/services/shopify-website-development

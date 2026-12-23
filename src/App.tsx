@@ -7,6 +7,8 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Layout from "./components/Layout";
 import Home from "./pages/Home";
 import Services from "./pages/Services";
+import CareerServices from "./pages/CareerServices";
+import { careerCategory, careerDescription, careerGroups } from "./data/careerServices";
 import ServiceDetail from "./pages/ServiceDetail";
 import About from "./pages/About";
 import Testimonials from "./pages/Testimonials";
@@ -67,6 +69,10 @@ const pageMetadata: Record<string, PageMetadata> = {
     title: "E-commerce SEO, AEO & Growth Resources | QOA Creative Tech",
     description: "Read practical QOA Creative Tech guides about e-commerce SEO, Answer Engine Optimization, Generative Engine Optimization, product pages, and conversions.",
   },
+  "/career-services": {
+    title: "Resume, CV & LinkedIn Career Services | QOA Creative Tech",
+    description: "Professional resume and CV writing, ATS resume optimization, cover letters, LinkedIn profiles, portfolio websites and job application assistance from QOA Creative Tech.",
+  },
   "/checkout": {
     title: "Secure Checkout | QOA Creative Tech",
     description: "Complete your QOA Creative Tech service checkout.",
@@ -105,6 +111,7 @@ const breadcrumbLabels: Record<string, string> = {
   "/contact": "Contact",
   "/resources": "Resources",
   "/checkout": "Checkout",
+  "/career-services": "Career Services",
 };
 
 const RouteMetadata = () => {
@@ -179,6 +186,22 @@ const RouteMetadata = () => {
       graph[0].mainEntity = { "@id": serviceId };
     }
 
+    if (path === "/career-services") {
+      const serviceId = `${canonicalUrl}#service`;
+      graph.push({
+        "@type": "Service", "@id": serviceId, name: careerCategory,
+        description: careerDescription, url: canonicalUrl,
+        provider: { "@id": organizationId },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog", name: careerCategory,
+          itemListElement: careerGroups.map((group) => ({
+            "@type": "Offer", itemOffered: { "@type": "Service", name: group.title, description: group.description, url: `${canonicalUrl}#${group.id}` },
+          })),
+        },
+      });
+      graph[0].mainEntity = { "@id": serviceId };
+    }
+
     if (article) {
       graph.push(aboutPersonSchema);
       graph.push({
@@ -227,6 +250,7 @@ const App = () => (
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/services" element={<Services />} />
+              <Route path="/career-services" element={<CareerServices />} />
               <Route path="/services/:slug" element={<ServiceDetail />} />
               <Route path="/about" element={<About />} />
               <Route path="/testimonials" element={<Testimonials />} />

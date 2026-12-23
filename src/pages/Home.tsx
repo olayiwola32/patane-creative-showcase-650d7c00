@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import Reveal from "@/components/Reveal";
-import { ArrowRight, Check, Clapperboard, Code2, Mail, Search, ShoppingBag, Sparkles, TrendingUp } from "lucide-react";
+import { ArrowRight, BriefcaseBusiness, Check, Clapperboard, Code2, Mail, Search, ShoppingBag, Sparkles, TrendingUp } from "lucide-react";
 import heroImage from "@/assets/hero-background.jpg";
 import heroStudio from "@/assets/hero-studio.jpg";
 import crossTossDashboard from "@/assets/portfolio/cross-toss-dashboard.png";
@@ -27,6 +27,7 @@ const Home = () => {
     { number: "04", icon: TrendingUp, title: "Paid growth", description: "Focused Google and social advertising, supported by clear tracking and practical optimization.", href: "/services" },
     { number: "05", icon: Clapperboard, title: "Video & book marketing", description: "AI-powered product and promotional videos, plus marketing that puts books in front of real readers.", href: "/services" },
     { number: "06", icon: Code2, title: "Technology & support", description: "Hands-on troubleshooting, integrations, security fixes, and continuing technical care.", href: "/services" },
+    { number: "07", icon: BriefcaseBusiness, title: "Career Development & Professional Branding", description: "Resume and CV writing, LinkedIn optimization, personal portfolios and practical job application support.", href: "/career-services" },
   ];
 
   const platforms = ["Shopify", "WooCommerce", "Wix", "BigCommerce", "Squarespace Commerce", "Adobe Commerce", "Klaviyo", "Google Ads"];

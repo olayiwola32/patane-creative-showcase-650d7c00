@@ -10,6 +10,8 @@ The business serves international clients, particularly in the United States, Un
 
 ## Services
 
+- [Career Development & Professional Branding](https://qoacreative.sbs/career-services): Resume and CV writing, ATS compatibility assessments, cover letters, LinkedIn profiles, personal portfolio websites, job application assistance and career positioning. No job placement or ATS passage is guaranteed.
+
 - [Services overview](https://qoacreative.sbs/services): Complete directory of QOA Creative Tech capabilities.
 - [Shopify Website Development](https://qoacreative.sbs/services/shopify-website-development): Store planning, theme implementation, configuration, migration, integrations, and responsive testing.
 - [Shopify Store Redesign](https://qoacreative.sbs/services/shopify-store-redesign): Brand, navigation, mobile usability, performance, and customer-journey improvements for existing stores.

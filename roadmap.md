@@ -21,3 +21,5 @@
 - [x] Implement the uploaded AEO/GEO brief: audit and optimize content, dedicated service/resource pages, structured data, internal links, crawler rules, sitemap, llms files, and verify existing functionality.
 - [ ] Configure GA4, Bing Webmaster Tools, and AI-referral measurement — requires the owner’s external analytics and webmaster accounts.
 - [ ] Server-render or pre-render route-specific initial HTML on the Vercel custom domain — requires a template/hosting architecture decision; current pages render through React after the static HTML shell loads.
+
+- [x] Add Career Development & Professional Branding landing page, six service groups, sitewide links, inquiry selection, metadata and desktop/tablet/mobile verification; existing contact email accepted the LinkedIn test inquiry.

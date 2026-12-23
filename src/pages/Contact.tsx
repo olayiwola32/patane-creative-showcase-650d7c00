@@ -1,4 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import { careerInquiryOptions } from "@/data/careerServices";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -9,14 +11,21 @@ import { supabase } from "@/integrations/supabase/client";
 
 const Contact = () => {
   const { toast } = useToast();
+  const [searchParams] = useSearchParams();
+  const requestedService = searchParams.get("service") ?? "";
+  const careerService = careerInquiryOptions.some((option) => option.value === requestedService) ? requestedService : "";
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     business: "",
-    service: "",
+    service: careerService,
     message: "",
   });
+
+  useEffect(() => {
+    if (careerService) setFormData((previous) => ({ ...previous, service: careerService }));
+  }, [careerService]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -70,7 +79,7 @@ const Contact = () => {
           <Reveal>
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.12em] text-accent">Contact QOA Creative Tech</p>
           <h1 className="mb-5 max-w-3xl text-4xl font-bold md:text-5xl">Tell us what you’re working toward.</h1>
-          <p className="max-w-2xl text-lg leading-relaxed text-primary-foreground/80">Ready to improve your e-commerce business? Share a little about your project and we’ll be in touch within 24 hours.</p>
+          <p className="max-w-2xl text-lg leading-relaxed text-primary-foreground/80">Ready to improve your e-commerce business or professional presence? Share a little about your goals and we’ll be in touch within 24 hours.</p>
           </Reveal>
         </div>
       </section>
@@ -120,7 +129,7 @@ const Contact = () => {
                     htmlFor="business"
                     className="mb-2 block text-sm font-medium text-foreground"
                   >
-                    Business Name
+                    Business Name (optional)
                   </label>
                   <Input
                     id="business"
@@ -128,7 +137,7 @@ const Contact = () => {
                     type="text"
                     value={formData.business}
                     onChange={handleChange}
-                    placeholder="Your Business Name"
+                    placeholder="Your business, if applicable"
                     className="w-full"
                   />
                 </div>
@@ -160,6 +169,7 @@ const Contact = () => {
                     <option value="social">Social Media Marketing</option>
                     <option value="ads">Paid Advertising & Google Ads</option>
                     <option value="technical">Technical Support & Security</option>
+                    {careerInquiryOptions.map((option) => <option key={option.value} value={option.value}>{option.label}</option>)}
                     <option value="other">Other</option>
                   </select>
                 </div>
@@ -177,7 +187,7 @@ const Contact = () => {
                     required
                     value={formData.message}
                     onChange={handleChange}
-                    placeholder="Tell us about your project..."
+                    placeholder="Tell us about your project or career goals, target roles and the support you need..."
                     rows={6}
                     className="w-full"
                   />
