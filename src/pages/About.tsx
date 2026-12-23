@@ -81,6 +81,14 @@ const capabilities = [
     title: "Conversion rate optimization",
     description: "Research-led improvements to customer journeys, marketing, and retention that support sustainable e-commerce growth.",
   },
+  {
+    title: "Executive resumes & LinkedIn positioning",
+    description: "Achievement-led resumes, tailored cover letters, and LinkedIn profiles that communicate professional value, with ATS-conscious formatting and compatibility assessments.",
+  },
+  {
+    title: "Personal portfolios & professional branding",
+    description: "Personal websites, professional bios, and project showcases that bring experience and achievements together in a clear digital presence.",
+  },
 ];
 
 const About = () => (
@@ -91,14 +99,14 @@ const About = () => (
           <div className="overflow-hidden rounded-sm border border-primary-foreground/15 bg-secondary shadow-[var(--shadow-large)]">
             <img
               src="/images/qudus-olayiwola-profile.webp"
-              alt="Qudus Olayiwola, Founder and Lead E-commerce Specialist at QOA Creative Tech."
+              alt="Qudus Olayiwola, Founder, Lead E-commerce Specialist and Executive Resume Writer at QOA Creative Tech."
               className="aspect-[4/5] max-h-[680px] w-full object-cover object-[center_36%]"
               loading="eager"
               decoding="async"
             />
           </div>
           <div className="absolute bottom-4 left-4 right-4 border-l-2 border-accent bg-background/95 px-4 py-3 text-foreground sm:bottom-6 sm:left-6 sm:right-6">
-            <p className="text-sm font-semibold">Founder &amp; Lead E-commerce Specialist</p>
+            <p className="text-sm font-semibold">Founder, E-commerce Specialist &amp; Executive Resume Writer</p>
             <p className="mt-1 text-xs text-muted-foreground">QOA Creative Tech</p>
           </div>
         </Reveal>
@@ -106,14 +114,15 @@ const About = () => (
         <Reveal from="right" className="max-w-3xl">
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-accent">About the founder</p>
           <h1 className="mb-3 text-4xl font-bold leading-tight md:text-5xl">Qudus Olayiwola</h1>
-          <p className="mb-6 text-lg font-semibold text-primary-foreground/90">Founder and Lead E-commerce Specialist, QOA Creative Tech</p>
+          <p className="mb-6 text-lg font-semibold text-primary-foreground/90">Founder, Lead E-commerce Specialist &amp; Executive Resume Writer, QOA Creative Tech</p>
           <div className="space-y-4 text-sm leading-relaxed text-primary-foreground/80 md:text-base">
-            <p>My name is Qudus Olayiwola, Founder and Lead E-commerce Specialist at QOA Creative Tech. I am an e-commerce specialist with over three years of experience helping businesses build, manage, optimize, and grow their online stores.</p>
+            <p>My name is Qudus Olayiwola, Founder, Lead E-commerce Specialist and Executive Resume Writer at QOA Creative Tech. I am an e-commerce specialist with over three years of experience helping businesses build, manage, optimize, and grow their online stores.</p>
             <p>My work focuses on improving e-commerce experiences through strategic store development, website redesign, search engine optimization, conversion rate optimization, digital marketing, and customer retention.</p>
             <p>I work across multiple e-commerce platforms, including Shopify, Wix, WooCommerce, and other leading commerce solutions, helping businesses improve their online visibility, customer experience, and overall store performance.</p>
+            <p>Alongside my e-commerce work, I support professionals, graduates and executives with resume and CV writing, tailored cover letters, LinkedIn profile optimization, and personal portfolio websites. I focus on clear achievement-led writing, industry-relevant positioning, and ATS-conscious structure and compatibility assessments—not guaranteed screening approval or job placement.</p>
             <p>At QOA Creative Tech, I lead a team of five additional specialists with expertise in brand strategy, website development, technical optimization, email marketing, and digital content.</p>
-            <p>Together, we combine technical expertise, creativity, and practical growth strategies to help businesses build stronger online experiences and achieve sustainable growth.</p>
-            <p>My goal is simple: to help businesses get more from their e-commerce platforms through better technology, visibility, strategy, and execution.</p>
+            <p>Together, we combine technical expertise, creativity, and thoughtful presentation to help businesses build stronger digital experiences and professionals communicate their value.</p>
+            <p>My goal is simple: to connect better technology, clear positioning, and practical strategy—whether you are growing an online business or building your professional identity.</p>
           </div>
           <div className="mt-7 flex flex-wrap items-center gap-3 border-t border-primary-foreground/15 pt-5">
             <Button asChild variant="secondary">
@@ -204,8 +213,8 @@ const About = () => (
         <div className="mb-10 max-w-2xl">
           <Reveal>
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.12em] text-accent">Our expertise</p>
-            <h2 className="text-3xl font-bold md:text-4xl">E-commerce growth, beyond store builds.</h2>
-            <p className="mt-3 text-muted-foreground">As an e-commerce growth specialist, I connect store management, development, optimization, and marketing around each business’s goals.</p>
+            <h2 className="text-3xl font-bold md:text-4xl">Digital growth & professional positioning.</h2>
+            <p className="mt-3 text-muted-foreground">I connect e-commerce growth with professional branding, helping businesses improve their stores and professionals present their experience clearly.</p>
           </Reveal>
         </div>
         <div className="grid gap-x-10 sm:grid-cols-2">
@@ -241,6 +250,7 @@ const About = () => (
         <Reveal from="right" className="flex flex-wrap gap-3">
           <Button asChild variant="outline"><Link to="/services">Services</Link></Button>
           <Button asChild variant="outline"><Link to="/portfolio">Portfolio</Link></Button>
+          <Button asChild variant="outline"><Link to="/career-services">Career Services</Link></Button>
           <Button asChild variant="hero"><Link to="/contact">Get in Touch <ArrowRight /></Link></Button>
         </Reveal>
       </div>

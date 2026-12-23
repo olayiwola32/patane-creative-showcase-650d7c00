@@ -23,3 +23,6 @@
 - [ ] Server-render or pre-render route-specific initial HTML on the Vercel custom domain — requires a template/hosting architecture decision; current pages render through React after the static HTML shell loads.
 
 - [x] Add Career Development & Professional Branding landing page, six service groups, sitewide links, inquiry selection, metadata and desktop/tablet/mobile verification; existing contact email accepted the LinkedIn test inquiry.
+
+- [x] Update shared footer email, remove Instagram profile and its metadata reference, align founder biography with executive resume writing; all 24 routes open and reload in the browser, desktop/tablet/mobile checks pass, and live direct-page requests return 200.
+- [ ] Add two or three genuine resume and LinkedIn client testimonials — awaiting genuine client quotes and permission-approved display names; the owner requested invented realistic reviews, which will not be presented as authentic testimonials.

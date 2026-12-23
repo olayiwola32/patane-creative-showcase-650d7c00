@@ -46,8 +46,8 @@ const pageMetadata: Record<string, PageMetadata> = {
     description: "Explore e-commerce website development, store optimization, SEO, AEO, GEO, email marketing, and digital growth services from QOA Creative Tech.",
   },
   "/about": {
-    title: "Qudus Olayiwola | Lead E-commerce Specialist",
-    description: "Qudus Olayiwola is Founder and Lead E-commerce Specialist at QOA Creative Tech, helping brands grow through store management, development, SEO, and optimization.",
+    title: "Qudus Olayiwola | E-commerce Specialist & Executive Resume Writer",
+    description: "Meet Qudus Olayiwola, Founder, E-commerce Specialist and Executive Resume Writer at QOA Creative Tech, supporting online businesses and professional career branding.",
   },
   "/portfolio": {
     title: "E-commerce Portfolio & Case Studies | QOA Creative Tech",
@@ -84,8 +84,8 @@ const aboutPersonSchema = {
   "@type": "Person",
   "@id": personId,
   name: "Qudus Olayiwola",
-  jobTitle: "Founder and Lead E-commerce Specialist",
-  description: "Founder and Lead E-commerce Specialist at QOA Creative Tech with over three years of experience in e-commerce store management, development, optimization, SEO, and growth.",
+  jobTitle: "Founder, Lead E-commerce Specialist and Executive Resume Writer",
+  description: "Founder, Lead E-commerce Specialist and Executive Resume Writer at QOA Creative Tech. Over three years of e-commerce experience, alongside resume writing, LinkedIn optimization, and professional branding services.",
   url: `${siteUrl}/about`,
   image: `${siteUrl}/images/qudus-olayiwola-profile.webp`,
   sameAs: ["https://ng.linkedin.com/in/qudus-odunewu"],
@@ -99,6 +99,9 @@ const aboutPersonSchema = {
     "WooCommerce Website Development",
     "Wix E-commerce",
     "Conversion Rate Optimization",
+    "Executive Resume Writing",
+    "LinkedIn Profile Optimization",
+    "Professional Branding",
   ],
 };
 
